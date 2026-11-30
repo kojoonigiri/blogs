@@ -2,7 +2,7 @@
 title: "Jajanan Indonesia: Kumpulan Camilan Tradisional Khas Nusantara yang Kaya Rasa, Sehat, Gurih, Cocok untuk Kamu yang Suka Culiner Menyenangkan"
 date: 2026-11-26
 description: Penyajian jajanan tradisional khas 2026-11-26-jajanan-indonesia yang mudah ditemukan di pasar, kaki lima, maupun kafe kecil. Ciri khas jajanan ini bervariasi, mulai dari yang digoreng, dipanggang, hingga diseduh.
-coverImage: /images/blog/Pie_Susu_Aneka_Rasa_Pacitan.jpg
+coverImage: /images/blog/Kue_Srikaya_Khas_Palembang.jpg
 tags:
 
   - jajanan indonesia

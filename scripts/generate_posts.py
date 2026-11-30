@@ -9,7 +9,7 @@ Flow (per run):
   3. commit + push to GitHub main
   4. refresh sitemap.xml
 
-No API keys needed (image source = Wikimedia Commons, free for commercial use).
+No API keys needed (image sources = Wikimedia Commons + Openverse, free for commercial use).
 """
 import datetime
 import json
@@ -339,23 +339,38 @@ def _clean_filename(path, default_ext=".jpg"):
 
 
 def fetch_image_for_topic(topic, slug):
-    """Return (filename, metadata) or (None, None)."""
-    candidates = topic["keywords"].split(",")
+    """Return (filename, metadata) or (None, None).
+
+    Tries every cached candidate (shuffled) instead of a single random pick,
+    and refreshes the search once per keyword when all candidates are used.
+    """
+    candidates = [k.strip() for k in topic["keywords"].split(",") if k.strip()]
     for kw in candidates:
-        kw = kw.strip()
-        results = search(kw)
-        if not results:
-            continue
-        chosen = random.choice(results)
-        url = chosen["url"]
-        if is_image_used(url):
-            continue
-        parsed = urllib.parse.urlparse(url)
-        name = _clean_filename(parsed.path)
-        dest = os.path.join(IMAGE_DIR, name)
-        if download(url, dest):
-            mark_image_used(url)
-            return name, chosen
+        for refresh in (False, True):
+            try:
+                results = search(kw, refresh=refresh)
+            except Exception as exc:
+                print(f"  [WARN] pencarian gagal untuk '{kw}': {exc}")
+                break
+            if not results:
+                break
+
+            pool = list(results)
+            random.shuffle(pool)
+            for chosen in pool:
+                url = chosen.get("url")
+                if not url or is_image_used(url):
+                    continue
+                parsed = urllib.parse.urlparse(url)
+                name = _clean_filename(parsed.path)
+                dest = os.path.join(IMAGE_DIR, name)
+                try:
+                    if download(url, dest):
+                        mark_image_used(url)
+                        return name, chosen
+                except Exception as exc:
+                    print(f"  [WARN] download gagal ({chosen.get('source', '?')}): {exc}")
+                    continue
     return None, None
 
 
@@ -405,7 +420,11 @@ def update_sitemap():
 
 def run_article(topic, verbose=True):
     slug = make_slug(topic, now())
-    cover, meta = fetch_image_for_topic(topic, slug)
+    try:
+        cover, meta = fetch_image_for_topic(topic, slug)
+    except Exception as exc:
+        print(f"  [WARN] gambar gagal untuk {topic['id']}: {exc}")
+        return False
     if cover is None:
         print(f"  [GAGAL] tidak dapat gambar unik untuk: {topic['title']}")
         return False
@@ -445,8 +464,11 @@ def main():
     selected = random.sample(TOPICS, min(n, len(TOPICS)))
     ok = 0
     for t in selected:
-        if run_article(t):
-            ok += 1
+        try:
+            if run_article(t):
+                ok += 1
+        except Exception as exc:
+            print(f"  [WARN] artikel gagal ({t['id']}): {exc}")
     if ok == 0:
         print("[INFO] tidak ada yang dihasilkan.")
         return

@@ -1,0 +1,5 @@
+# Local cache & backups (never publish)
+scripts/.image_search_cache.json
+scripts/*.bak
+__pycache__/
+*.pyc
