@@ -253,3 +253,13 @@ Traceback (most recent call last):
   File "/usr/lib/python3.14/urllib/request.py", line 611, in http_error_default
     raise HTTPError(req.full_url, code, msg, hdrs, fp)
 urllib.error.HTTPError: HTTP Error 429: Too Many Requests
+[INFO] ditemukan 23 gambar yang sudah dipakai. Jalankan --force untuk menambahkan lebih banyak.
+[INFO] memilih 6 topik secara acak dari 6 kategori
+  [OK] post: 2026-11-30-jajanan-indonesia.md | gambar: Lomba_Kreasi_Jajanan_Polo_Pendem_2025_Jombang_090726.jpg (cc by 4.0)
+  [OK] post: 2026-11-30-tempat-wisata-bandung.md | gambar: Penangkaran_Rusa_Ranca_Upas_2C_Kampung_Cai_2C_Kabupaten_Bandung_2C_Jawa_Barat_2C_Indonesia__289_29.jpg (by-sa 4.0)
+  [OK] post: 2026-11-30-tempat-wisata-jawa-barat.md | gambar: Penangkaran_Rusa_Ranca_Upas_2C_Kampung_Cai_2C_Kabupaten_Bandung_2C_Jawa_Barat_2C_Indonesia__287_29.jpg (cc by-sa 4.0)
+  [OK] post: 2026-11-30-wisata-indonesia.md | gambar: Bagian_Depan_Mobil_Wisata_Kebumen_Jateng_Indonesia.jpg (cc by-sa 4.0)
+  [OK] post: 2026-11-30-jajanan-bandung.md | gambar: Cilok_Jajanan_Khas_Bandung.jpg (cc by-sa 4.0)
+  [OK] post: 2026-11-30-jajanan-lokal.md | gambar: Lepet_Jajanan_Pasar_5.jpg (cc by 4.0)
+
+[OK] selesai: 6 artikel dipublish ke main.
