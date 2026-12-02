@@ -263,3 +263,13 @@ urllib.error.HTTPError: HTTP Error 429: Too Many Requests
   [OK] post: 2026-11-30-jajanan-lokal.md | gambar: Lepet_Jajanan_Pasar_5.jpg (cc by 4.0)
 
 [OK] selesai: 6 artikel dipublish ke main.
+[INFO] ditemukan 29 gambar yang sudah dipakai. Jalankan --force untuk menambahkan lebih banyak.
+[INFO] memilih 6 topik secara acak dari 6 kategori
+  [OK] post: 2026-12-01-jajanan-indonesia.md | gambar: A_Beautiful__22Kue_Ape_22.jpg (by-sa 4.0)
+  [OK] post: 2026-12-01-wisata-indonesia.md | gambar: Beberapa_contoh_kereta_wisata_komersial_di_Indonesia..jpg (cc by-sa 4.0)
+  [OK] post: 2026-12-01-tempat-wisata-jawa-barat.md | gambar: Kawah_Putih_Bandung_Indonesia.jpg (cc by-sa 4.0)
+  [OK] post: 2026-12-01-jajanan-bandung.md | gambar: 4240711334_d0bf602c37_b.jpg (by 2.0)
+  [OK] post: 2026-12-01-jajanan-lokal.md | gambar: Jajanan_Karak.jpg (cc by 4.0)
+  [OK] post: 2026-12-01-tempat-wisata-bandung.md | gambar: Kawah_Putih_Bandung.jpg (cc by-sa 4.0)
+
+[OK] selesai: 6 artikel dipublish ke main.
