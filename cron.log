@@ -280,3 +280,10 @@ urllib.error.HTTPError: HTTP Error 429: Too Many Requests
   [OK] post: 2026-12-02-jajanan-indonesia.md | gambar: Aneka_Jajanan_Pasar.jpg (cc0)
 
 [OK] selesai: 3 artikel dipublish ke main.
+[INFO] ditemukan 39 gambar yang sudah dipakai. Jalankan --force untuk menambahkan lebih banyak.
+[INFO] memilih 3 topik secara acak dari 6 kategori
+  [OK] post: 2026-12-03-jajanan-indonesia.md | gambar: Gemblong_1.jpg (by-sa 4.0)
+  [OK] post: 2026-12-03-wisata-indonesia.md | gambar: Carissa_carandas_flowers.JPG (by-sa 3.0)
+  [OK] post: 2026-12-03-tempat-wisata-bandung.md | gambar: Penangkaran_Rusa_Ranca_Upas_2C_Kampung_Cai_2C_Kabupaten_Bandung_2C_Jawa_Barat_2C_Indonesia__281_29.jpg (cc by-sa 4.0)
+
+[OK] selesai: 3 artikel dipublish ke main.
