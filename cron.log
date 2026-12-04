@@ -287,3 +287,13 @@ urllib.error.HTTPError: HTTP Error 429: Too Many Requests
   [OK] post: 2026-12-03-tempat-wisata-bandung.md | gambar: Penangkaran_Rusa_Ranca_Upas_2C_Kampung_Cai_2C_Kabupaten_Bandung_2C_Jawa_Barat_2C_Indonesia__281_29.jpg (cc by-sa 4.0)
 
 [OK] selesai: 3 artikel dipublish ke main.
+[INFO] ditemukan 43 gambar yang sudah dipakai. Jalankan --force untuk menambahkan lebih banyak.
+[INFO] memilih 6 topik secara acak dari 6 kategori
+  [OK] post: 2026-12-04-jajanan-bandung.md | gambar: Getuk_bandung_2.jpg (cc by-sa 4.0)
+  [OK] post: 2026-12-04-jajanan-indonesia.md | gambar: Ragam_jajanan_1.jpg (cc by-sa 4.0)
+  [OK] post: 2026-12-04-tempat-wisata-bandung.md | gambar: Air_Terjun_Curug_Omas_Maribaya_Lembang_2C10062017.jpg (cc by-sa 4.0)
+  [OK] post: 2026-12-04-wisata-indonesia.md | gambar: Wisata_Pantai_Modangan.jpg (cc by-sa 4.0)
+  [OK] post: 2026-12-04-jajanan-lokal.md | gambar: Lepet_Jajanan_Pasar_6.jpg (cc by 4.0)
+  [OK] post: 2026-12-04-tempat-wisata-jawa-barat.md | gambar: Penangkaran_Rusa_Ranca_Upas_2C_Kampung_Cai_2C_Kabupaten_Bandung_2C_Jawa_Barat_2C_Indonesia__286_29.jpg (cc by-sa 4.0)
+
+[OK] selesai: 6 artikel dipublish ke main.
