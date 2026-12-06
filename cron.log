@@ -306,3 +306,10 @@ urllib.error.HTTPError: HTTP Error 429: Too Many Requests
   [OK] post: 2026-12-05-tempat-wisata-jawa-barat.md | gambar: Telaga_Warna_seats_and_fog.jpg (cc by-sa 4.0)
 
 [OK] selesai: 5 artikel dipublish ke main.
+[INFO] ditemukan 56 gambar yang sudah dipakai. Jalankan --force untuk menambahkan lebih banyak.
+[INFO] memilih 3 topik secara acak dari 6 kategori
+  [OK] post: 2026-12-06-tempat-wisata-jawa-barat.md | gambar: Foto_kelenteng_Jawa_Barat.jpg (cc by-sa 3.0)
+  [OK] post: 2026-12-06-wisata-indonesia.md | gambar: Wisata_Komodo_AKAP_Surabaya_E2_80_93Denpasar__282022_29.jpg (cc by-sa 4.0)
+  [OK] post: 2026-12-06-tempat-wisata-bandung.md | gambar: Kawah_Putih_Bandung_Indonesia.jpg (by-sa 4.0)
+
+[OK] selesai: 3 artikel dipublish ke main.
