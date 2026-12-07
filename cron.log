@@ -313,3 +313,11 @@ urllib.error.HTTPError: HTTP Error 429: Too Many Requests
   [OK] post: 2026-12-06-tempat-wisata-bandung.md | gambar: Kawah_Putih_Bandung_Indonesia.jpg (by-sa 4.0)
 
 [OK] selesai: 3 artikel dipublish ke main.
+[INFO] ditemukan 60 gambar yang sudah dipakai. Jalankan --force untuk menambahkan lebih banyak.
+[INFO] memilih 4 topik secara acak dari 6 kategori
+  [OK] post: 2026-12-07-jajanan-indonesia.md | gambar: Lomba_Kreasi_Jajanan_Polo_Pendem_2025_Jombang_091729.jpg (by 4.0)
+  [OK] post: 2026-12-07-tempat-wisata-jawa-barat.md | gambar: Penangkaran_Rusa_Ranca_Upas_2C_Kampung_Cai_2C_Kabupaten_Bandung_2C_Jawa_Barat_2C_Indonesia__283_29.jpg (by-sa 4.0)
+  [OK] post: 2026-12-07-tempat-wisata-bandung.md | gambar: Tempat-Wisata-di-Bandung-Gambar-Gedung-Sate.jpg (by-sa 3.0)
+  [OK] post: 2026-12-07-wisata-indonesia.md | gambar: Logo_Wisata_Djogja.png (cc0)
+
+[OK] selesai: 4 artikel dipublish ke main.
