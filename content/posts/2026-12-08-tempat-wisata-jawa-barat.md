@@ -2,7 +2,7 @@
 title: "Tempat Wisata di Jawa Barat: 15 Destinasi Pilihan Menyenangkan dari Pantai, Pegunungan, Kuliner, Budaya, dan Liburan"
 date: 2026-12-08
 description: Penyajian jajanan tradisional khas 2026-12-08-tempat-wisata-jawa-barat yang mudah ditemukan di pasar, kaki lima, maupun kafe kecil. Ciri khas jajanan ini bervariasi, mulai dari yang digoreng, dipanggang, hingga diseduh.
-coverImage: /images/blog/Kawah_Putih_Bandung_Jawa_Barat.jpg
+coverImage: /images/blog/Danau_Situ_Patenggang_2C_Ciwidey_2C_Jawa_Barat.jpg
 tags:
 
   - wisata jawa barat
