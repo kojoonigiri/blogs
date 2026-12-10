@@ -339,3 +339,13 @@ urllib.error.HTTPError: HTTP Error 429: Too Many Requests
   [OK] post: 2026-12-09-wisata-indonesia.md | gambar: 26207934473_b657c51b9e_b.jpg (by 2.0)
 
 [OK] selesai: 5 artikel dipublish ke main.
+[INFO] ditemukan 76 gambar yang sudah dipakai. Jalankan --force untuk menambahkan lebih banyak.
+[INFO] memilih 6 topik secara acak dari 6 kategori
+  [OK] post: 2026-12-10-wisata-indonesia.md | gambar: Vilo_Coffee_Kota_Wisata.jpg (cc by-sa 4.0)
+  [OK] post: 2026-12-10-jajanan-bandung.md | gambar: Bandros__28Bandung_Tour_On_Bus_29.jpg (by-sa 4.0)
+  [OK] post: 2026-12-10-tempat-wisata-bandung.md | gambar: Suasana_Dusun_Bambu.jpg (cc by 4.0)
+  [OK] post: 2026-12-10-tempat-wisata-jawa-barat.md | gambar: Penangkaran_Rusa_Ranca_Upas_2C_Kampung_Cai_2C_Kabupaten_Bandung_2C_Jawa_Barat_2C_Indonesia__287_29.jpg (by-sa 4.0)
+  [OK] post: 2026-12-10-jajanan-lokal.md | gambar: Kue_latok_warna-warni.jpg (cc by-sa 4.0)
+  [OK] post: 2026-12-10-jajanan-indonesia.md | gambar: Bolu_emprit.jpg (by-sa 4.0)
+
+[OK] selesai: 6 artikel dipublish ke main.

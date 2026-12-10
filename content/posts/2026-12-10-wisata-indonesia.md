@@ -2,7 +2,7 @@
 title: "Wisata Indonesia: Destinasi Pelancongan Melintasi Daerah dengan Keindahan Alam, Budaya, dan Nikmat yang Tak Terlupakan"
 date: 2026-12-10
 description: Penyajian jajanan tradisional khas 2026-12-10-wisata-indonesia yang mudah ditemukan di pasar, kaki lima, maupun kafe kecil. Ciri khas jajanan ini bervariasi, mulai dari yang digoreng, dipanggang, hingga diseduh.
-coverImage: /images/blog/Vilo_Coffee_Kota_Wisata.jpg
+coverImage: /images/blog/Foto_new_wisata_watu_rumpuk.jpg
 tags:
 
   - wisata indonesia
