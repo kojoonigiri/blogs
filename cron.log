@@ -349,3 +349,10 @@ urllib.error.HTTPError: HTTP Error 429: Too Many Requests
   [OK] post: 2026-12-10-jajanan-indonesia.md | gambar: Bolu_emprit.jpg (by-sa 4.0)
 
 [OK] selesai: 6 artikel dipublish ke main.
+[INFO] ditemukan 83 gambar yang sudah dipakai. Jalankan --force untuk menambahkan lebih banyak.
+[INFO] memilih 3 topik secara acak dari 6 kategori
+  [OK] post: 2026-12-11-jajanan-indonesia.md | gambar: Lomba_Kreasi_Jajanan_Polo_Pendem_2025_Jombang_091743.jpg (cc by 4.0)
+  [OK] post: 2026-12-11-wisata-indonesia.md | gambar: Wisata_Pantai_Dubibir_3.jpg (cc by-sa 4.0)
+  [OK] post: 2026-12-11-tempat-wisata-jawa-barat.md | gambar: Happy_Camp.jpg (by-sa 4.0)
+
+[OK] selesai: 3 artikel dipublish ke main.
