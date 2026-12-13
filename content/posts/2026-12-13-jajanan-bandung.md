@@ -1,8 +1,8 @@
 ---
 title: "Jajanan Khas Bandung: Kumpulan Camilan Tradisional Sunda yang Enak Dimakan, Sehat, Gurih, dan Sering Dicari Warga serta Wisatawan"
 date: 2026-12-13
-description: Penyajian jajanan tradisional khas 2026-12-13-jajanan-bandung yang mudah ditemukan di pasar, kaki lima, maupun kafe kecil. Ciri khas jajanan ini bervariasi, mulai dari yang digoreng, dipanggang, hingga diseduh.
-coverImage: /images/blog/Bandros__28Bandung_Tour_On_Bus_29.jpg
+description: Jajanan khas Bandung adalah kumpulan camilan tradisional yang berkembang dari kuliner Sunda. Ciri khasnya adalah rasa manis, gurih, pedas, dan renyah...
+coverImage: /images/blog/Batagor_Bandung.jpg
 tags:
 
   - jajanan bandung

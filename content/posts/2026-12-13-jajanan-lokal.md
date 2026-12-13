@@ -1,7 +1,7 @@
 ---
 title: "Jajanan Local di Berbagai Daerah Indonesia: Camilan Khas yang Menggambarkan Keunikan Budaya Setiap Daerah serta Cita Rasanya"
 date: 2026-12-13
-description: Penyajian jajanan tradisional khas 2026-12-13-jajanan-lokal yang mudah ditemukan di pasar, kaki lima, maupun kafe kecil. Ciri khas jajanan ini bervariasi, mulai dari yang digoreng, dipanggang, hingga diseduh.
+description: Jajanan lokal adalah camilan dan makanan ringan yang berkembang di suatu daerah tertentu, dengan ciri khas bahan dan cara penyajian yang khas. Setiap...
 coverImage: /images/blog/Risol_Jajanan_Pasar_7.jpg
 tags:
 

@@ -374,13 +374,25 @@ def fetch_image_for_topic(topic, slug):
     return None, None
 
 
+def _desc(topic, limit=155):
+    """Short meta description from the first body paragraph (no headings)."""
+    text = ""
+    for line in topic["body"].splitlines():
+        s = line.strip()
+        if not s or s.startswith("#"):
+            continue
+        text = s
+        break
+    text = re.sub(r"[*_`]", "", text)
+    if len(text) > limit:
+        text = text[: max(limit - 3, 1)].rsplit(" ", 1)[0].rstrip(",;:") + "..."
+    return text or topic["title"]
+
+
 def write_post(topic, slug, cover, date):
     os.makedirs(CONTENT_DIR, exist_ok=True)
-    os.makedirs(os.path.join(IMAGE_DIR, slug), exist_ok=True)
     title = topic["title"]
-    desc = (f"Penyajian jajanan tradisional khas {slug} yang mudah ditemukan di "
-            f"pasar, kaki lima, maupun kafe kecil. Ciri khas jajanan ini bervariasi, "
-            f"mulai dari yang digoreng, dipanggang, hingga diseduh.")
+    desc = _desc(topic)
     tags = topic["tags"]
     tags_list = [t.strip() for t in tags.split(",")] if isinstance(tags, str) else list(tags)
     tags_md = "\n  - " + "\n  - ".join(tags_list)

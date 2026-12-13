@@ -1,7 +1,7 @@
 ---
 title: "Tempat Wisata di Bandung dan Sekitarnya: 10 Destinasi Liburan Menyenangkan dari Kepadean dengan Alam, Kuliner, Budaya"
 date: 2026-12-13
-description: Penyajian jajanan tradisional khas 2026-12-13-tempat-wisata-bandung yang mudah ditemukan di pasar, kaki lima, maupun kafe kecil. Ciri khas jajanan ini bervariasi, mulai dari yang digoreng, dipanggang, hingga diseduh.
+description: Bandung dan sekitarnya menawarkan beragam destinasi wisata, mulai dari perkotaan, pegunungan, sawah terasering, kaki gunung, hingga kawasan sejarah dan...
 coverImage: /images/blog/Sunrise_Point_Cukul_by_Bunga.jpg
 tags:
 
