@@ -272,15 +272,13 @@
       return date.toLocaleDateString("id-ID", { day: "numeric", month: "long", year: "numeric" });
     }
 
-    // Menyesuaikan path gambar Pages CMS ke path GitHub Pages (/blogs/public/images/blog/...)
+    // GitHub Pages project site: /blogs/public/images/blog/...
     function fixImagePath(imgPath) {
       if (!imgPath) return "https://placehold.co/800x500/dc2626/ffffff?text=Kojo+Onigiri+Blog";
       if (/^https?:\/\//i.test(imgPath)) return imgPath;
       const clean = imgPath.replace(/^\/+/, "").replace(/[?&].*$/, "");
       const encoded = clean.split("/").map(encodeURIComponent).join("/");
-      // GitHub Pages project site: /blogs/ adalah root repo, file ada di public/
-      const base = window.location.pathname.replace(/\/[^/]*$/, "");
-      return `${base}/public/${encoded}`;
+      return `https://kojoonigiri.biz.id/blogs/public/${encoded}`;
     }
 
     // Ambil seluruh artikel dari GitHub API
@@ -312,7 +310,9 @@
 
     // Render Halaman Grid Daftar Artikel atau Halaman Detail Artikel
     async function render() {
-      const hash = window.location.hash;
+      // Dukung URL bersih /blogs/<slug>/ selain hash #/post/<slug>
+      const pathMatch = window.location.pathname.match(/^\/blogs\/([^\/]+)\/?$/);
+      const hash = window.location.hash || (pathMatch ? '#/post/' + pathMatch[1] : '');
       try {
         posts = await fetchAllPosts();
 
