@@ -1,0 +1,10 @@
+# Tempel link listing/iklan Jantikowidy di sini, satu URL per baris.
+# Baris berawalan # adalah komentar dan akan dilewati.
+# Contoh:
+# https://www.rumah123.com/properti/bandung-ujungberung/rumah-progress-siap-huni-shm-arcamanik-sindanglaya-kota-bandung-2-lantai-hos42102809/
+#
+# Ditambahkan 2026-12-17 dari snippet pencarian publik.
+# Catatan: halaman listing langsung merespons 403 ke tools; tidak dibuka dan tidak di-bypass.
+# Verifikasi harga/alamat saat user membuka sendiri dari browser.
+https://www.99.co/id/properti/rumah-dijual-1miliar-soreang-cp-1014824904
+https://www.rumah123.com/properti/bandung-ujungberung/rumah-progress-siap-huni-shm-arcamanik-sindanglaya-kota-bandung-2-lantai-hos42102809/
