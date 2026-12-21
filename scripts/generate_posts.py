@@ -12,6 +12,7 @@ Flow (per run):
 No API keys needed (image sources = Wikimedia Commons + Openverse, free for commercial use).
 """
 import datetime
+import glob
 import json
 import os
 import random
@@ -450,11 +451,42 @@ def run_article(topic, verbose=True):
     return True
 
 
+def published_titles():
+    """Judul artikel yang sudah ada di content/posts (untuk cegah duplikat)."""
+    titles = set()
+    for md_path in glob.glob(os.path.join(CONTENT_DIR, "*.md")):
+        try:
+            with open(md_path, encoding="utf-8") as f:
+                head = f.read(8192)
+        except OSError:
+            continue
+        m = re.search(r"^title:\s*(.+)$", head, re.MULTILINE)
+        if m:
+            titles.add(m.group(1).strip().strip('"'))
+    return titles
+
+
+def select_topics(n):
+    """Pilih topik belum pernah dipublikasikan; cukup 0 kalau semua sudah ada."""
+    existing = published_titles()
+    pool = [t for t in TOPICS if t["title"] not in existing]
+    if not pool:
+        print("[INFO] semua topik TOPICS sudah dipublikasikan. "
+              "Tambah topik baru agar generator bisa lanjut.")
+        return []
+    if len(pool) < len(TOPICS):
+        print(f"[INFO] {len(TOPICS) - len(pool)} topik sudah ada, "
+              f"sisa {len(pool)} topik baru.")
+    return random.sample(pool, min(n, len(pool)))
+
+
 def generate_posts(n_topics=None):
     used = get_used_images()
     print(f"  [INFO] gambar yang sudah dipakai: {len(used)}")
     n = n_topics or random.randint(3, 6)
-    selected = random.sample(TOPICS, min(n, len(TOPICS)))
+    selected = select_topics(n)
+    if not selected:
+        return 0
     ok = 0
     for t in selected:
         if run_article(t, verbose=False):
@@ -472,8 +504,11 @@ def main():
         print(f"[INFO] ditemukan {len(get_used_images())} gambar yang sudah dipakai. "
               f"Jalankan --force untuk menambahkan lebih banyak.")
     n = n or random.randint(3, 6)
-    print(f"[INFO] memilih {n} topik secara acak dari {len(TOPICS)} kategori")
-    selected = random.sample(TOPICS, min(n, len(TOPICS)))
+    selected = select_topics(n)
+    if not selected:
+        print("[INFO] tidak ada topik baru, tidak ada yang dipublikasikan.")
+        return
+    print(f"[INFO] memilih {len(selected)} topik baru secara acak dari {len(TOPICS)} kategori")
     ok = 0
     for t in selected:
         try:
