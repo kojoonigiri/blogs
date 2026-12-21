@@ -8,3 +8,6 @@
 # Verifikasi harga/alamat saat user membuka sendiri dari browser.
 https://www.99.co/id/properti/rumah-dijual-1miliar-soreang-cp-1014824904
 https://www.rumah123.com/properti/bandung-ujungberung/rumah-progress-siap-huni-shm-arcamanik-sindanglaya-kota-bandung-2-lantai-hos42102809/
+# Ditambahkan 2026-12-21 dari snippet publik (99.co, oleh Jantikowidy 4385503). Halaman 403 ke bot; harga/alamat/availability belum diverifikasi.
+https://www.99.co/id/properti/tanah-dijual-576jt-cimahi-utara-cp-1015680782
+https://www.99.co/id/properti/tanah-dijual-504jt-cimahi-utara-cp-1015680784
