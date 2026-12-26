@@ -61,17 +61,10 @@ def build_sitemap_xml(entries):
     lines.append("    <changefreq>daily</changefreq>")
     lines.append("    <priority>1.0</priority>")
     lines.append("  </url>")
-    # Blog index
-    lines.append("  <url>")
-    lines.append(f"    <loc>{BLOG_URL}</loc>")
-    lines.append(f"    <lastmod>{datetime.now().strftime('%Y-%m-%d')}</lastmod>")
-    lines.append("    <changefreq>weekly</changefreq>")
-    lines.append("    <priority>0.9</priority>")
-    lines.append("  </url>")
     # Posts sorted by date desc
     for title, date, slug in sorted(entries, key=lambda x: x[2], reverse=True):
         lines.append("  <url>")
-        lines.append(f"    <loc>{BLOG_URL}{slug}</loc>")
+        lines.append(f"    <loc>{BLOG_URL}{slug}/</loc>")
         lines.append(f"    <lastmod>{date}</lastmod>")
         lines.append("    <changefreq>weekly</changefreq>")
         lines.append("    <priority>0.8</priority>")

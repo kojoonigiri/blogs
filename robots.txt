@@ -1,0 +1,6 @@
+# Kojo Onigiri blog
+# Content signals: search yes, ai-input yes, ai-train no (adjust if needed)
+User-agent: *
+Allow: /
+
+Sitemap: https://kojoonigiri.biz.id/blogs/sitemap.xml
